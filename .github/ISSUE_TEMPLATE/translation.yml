@@ -1,0 +1,26 @@
+name: Translation improvement
+description: Propose a translation or glossary improvement.
+title: "[Translation]: "
+labels: [translation]
+body:
+  - type: dropdown
+    id: locale
+    attributes:
+      label: Locale
+      options: [ko, en, ja, zh-CN, zh-TW, other]
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed wording
+      description: Identify the current wording, proposed wording, and context.
+    validations:
+      required: true
+  - type: textarea
+    id: clinical
+    attributes:
+      label: Clinical-content impact
+      description: State whether the text is clinical. Clinical translations need native-language and clinical review.
+    validations:
+      required: true

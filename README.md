@@ -43,7 +43,21 @@ npm test
 
 # 프로덕션 빌드
 npm run build
+
+# 린트 검사
+npm run lint
 ```
+
+## 오픈소스 기여 및 임상 거버넌스
+
+- 기여 방법과 로컬 검증 절차: [CONTRIBUTING.md](CONTRIBUTING.md)
+- 임상 콘텐츠·번역 검토 기준: [docs/clinical-governance.md](docs/clinical-governance.md)
+- 다국어화 로드맵: [docs/internationalization.md](docs/internationalization.md)
+- 보안 및 임상 안전 이슈 신고: [SECURITY.md](SECURITY.md)
+- GitHub 공개 전환 절차: [docs/github-publication-guide.md](docs/github-publication-guide.md)
+- 기업 협력 제안서 초안: [docs/partnership-proposal-ko.md](docs/partnership-proposal-ko.md)
+
+GitHub Actions는 `ui`에서 린트, 테스트, 프로덕션 빌드를 수행합니다. 임상 규칙이나 번역된 임상 문구의 변경은 코드 검증 외에 해당 문서에서 정한 검토 승인이 필요합니다.
 
 
 ## 라이선스 (License)

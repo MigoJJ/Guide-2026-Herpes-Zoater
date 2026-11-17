@@ -56,6 +56,34 @@
   gap: var(--space-sm);
 }
 
+.languageSwitcher {
+  display: inline-flex;
+  overflow: hidden;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+}
+
+.languageButton {
+  border: 0;
+  border-right: 1px solid var(--border-medium);
+  background: var(--bg-surface-secondary);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  padding: 6px 7px;
+}
+
+.languageButton:last-child {
+  border-right: 0;
+}
+
+.languageButton[data-active='true'] {
+  background: var(--color-primary);
+  color: white;
+}
+
 .sessionBadge {
   font-size: 11px;
   font-weight: var(--font-weight-bold);
